@@ -3,28 +3,28 @@
     "op": "add",
     "path": "/server/behaviors/-",
     "value": { "code": "betterhusbandry" },
-    "file": "thylacinidae:entities/land/dasyuridae-adult",
+    "file": "thylacinidae:entities/animal/mammal/dasyuridae-adult",
     "dependsOn": [{"modid":"thylacinidae"}]
   },
   {
     "op": "add",
     "path": "/client/behaviors/-",
     "value": { "code": "betterhusbandry" },
-    "file": "thylacinidae:entities/land/dasyuridae-adult",
+    "file": "thylacinidae:entities/animal/mammal/dasyuridae-adult",
     "dependsOn": [{"modid":"thylacinidae"}]
   },
   {
     "op": "add",
     "path": "/server/behaviors/-",
     "value": { "code": "betterhusbandry" },
-    "file": "thylacinidae:entities/land/dasyuridae-baby",
+    "file": "thylacinidae:entities/animal/mammal/dasyuridae-baby",
     "dependsOn": [{"modid":"thylacinidae"}]
   },
   {
     "op": "add",
     "path": "/client/behaviors/-",
     "value": { "code": "betterhusbandry" },
-    "file": "thylacinidae:entities/land/dasyuridae-baby",
+    "file": "thylacinidae:entities/animal/mammal/dasyuridae-baby",
     "dependsOn": [{"modid":"thylacinidae"}]
   }
 ]
